@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Quiniela AI OMEGA</title>
+
+<style>
+
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+margin:0;
+}
+
+header{
+background:#020617;
+padding:20px;
+}
+
+nav a{
+margin-right:20px;
+color:#22c55e;
+font-weight:bold;
+text-decoration:none;
+}
+
+.panel{
+background:#1e293b;
+margin:20px;
+padding:20px;
+border-radius:10px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th,td{
+padding:10px;
+border:1px solid #334155;
+}
+
+.c1{color:#22c55e}
+.cx{color:#eab308}
+.c2{color:#ef4444}
+
+button{
+background:#22c55e;
+border:none;
+padding:12px 20px;
+color:white;
+font-size:16px;
+border-radius:6px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>⚽ Quiniela AI OMEGA</h1>
+
+<nav>
+
+<a href="#">Predicciones</a>
+<a href="#">Quinielas IA</a>
+<a href="#">Partidos trampa</a>
+<a href="#">Simulador</a>
+
+</nav>
+
+</header>
+
+<section class="panel">
+
+<h2>Predicciones IA Jornada</h2>
+
+<table>
+
+<tr>
+
+<th>Partido</th>
+<th class="c1">1</th>
+<th class="cx">X</th>
+<th class="c2">2</th>
+
+</tr>
+
+<tr>
+
+<td>Madrid vs Sevilla</td>
+<td class="c1">62%</td>
+<td class="cx">22%</td>
+<td class="c2">16%</td>
+
+</tr>
+
+<tr>
+
+<td>Betis vs Girona</td>
+<td class="c1">41%</td>
+<td class="cx">33%</td>
+<td class="c2">26%</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<section class="panel">
+
+<h2>🎯 Generar quinielas</h2>
+
+<button onclick="generate()">Generar 8 quinielas</button>
+
+<div id="quinielas"></div>
+
+</section>
+
+<script>
+
+function generate(){
+
+let container=document.getElementById("quinielas")
+
+container.innerHTML=""
+
+for(let i=1;i<=8;i++){
+
+let div=document.createElement("div")
+
+div.innerHTML="<br>Quiniela "+i+": 1 X 1 2 1 1 X 1 2 1 X 1 2 1"
+
+container.appendChild(div)
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
